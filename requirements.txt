@@ -1,0 +1,11 @@
+pyspark==3.5.1
+pymongo[srv]>=4.7
+certifi
+requests>=2.31.0
+pandas>=2.0.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+mcp>=1.0.0
+streamlit>=1.35.0
+ollama>=0.3.0
+python-dotenv>=1.0.0
